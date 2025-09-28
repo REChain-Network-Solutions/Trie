@@ -14,7 +14,7 @@ foldhash = "0.1.5"
 
 [dev-dependencies]
 keccak-hasher = { path = "../test-support/keccak-hasher" }
-criterion = "0.5.1"
+criterion = "0.7.0"
 
 [features]
 default = ["std"]
